@@ -2,11 +2,11 @@
 
 # Street Thiwpp's
 
-<p align="center"><a href="https://unmatched-codevibe.github.io/Thrift-Clothing-WebDemo/"><img src="https://img.shields.io/badge/OPEN_LIVE_STORE-2ea44f?style=for-the-badge" alt="OPEN LIVE STORE"></a></p>
+<p align="center"><a href="https://raw.githack.com/Unmatched-codevibe/Thrift-Clothing-WebDemo/main/index.html"><img src="https://img.shields.io/badge/OPEN_LIVE_STORE-2ea44f?style=for-the-badge" alt="OPEN LIVE STORE"></a></p>
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-b8860b?style=flat-square&logo=javascript&logoColor=white)
 
-[![Preview](docs/preview.jpg)](https://unmatched-codevibe.github.io/Thrift-Clothing-WebDemo/)
+[![Preview](docs/preview.jpg)](https://raw.githack.com/Unmatched-codevibe/Thrift-Clothing-WebDemo/main/index.html)
 
 A static multi-page thrift storefront concept designed for GitHub Pages.
 
